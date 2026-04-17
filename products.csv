@@ -1,0 +1,16 @@
+sku,product_name,category,subcategory,price,stock,description,supplier,last_update
+SKU001,iPhone 14 Pro,Electronics,Mobile,-999.99,150,Latest Apple flagship,Apple Inc,2024-01-15
+SKU002,Samsung Galaxy S24,Electronics,Mobile,899.00,200,,Samsung,2024-01-14
+SKU003,,Electronics,Laptop,1299.99,50,High performance laptop,,2024-01-13
+SKU004,iPad Air,Electronics,Tablets,599.99,,iPad with M1 chip,Apple Inc,2024-01-12
+SKU001,iPhone 14 Pro,Electronics,Mobile,999.99,150,Latest Apple flagship,Apple Inc,2024-01-15
+SKU006,Sony WH-1000XM5,Electronics,Audio,349.99,0,Premium noise-cancelling headphones,Sony,2024-01-11
+SKU007,Nintendo Switch,Gaming,Consoles,299.99,,Portable gaming console,Nintendo,2024-01-10
+,PlayStation 5,Gaming,Consoles,499.99,5,Next-gen console,Sony,2024-01-09
+SKU009,Xbox Series X,Gaming,Consoles,499.99,8,Microsoft gaming console,Microsoft,2024-01-08
+SKU010,Dell XPS 15,Electronics,Laptop,1599.99,,Professional laptop,Dell,2024-01-07
+SKU011,MacBook Pro,Electronics,Laptop,2499.99,25,Apple professional laptop,,2024-01-06
+SKU012,LG OLED TV,Electronics,TVs,1299.99,,High quality OLED television,LG,2024-01-05
+,Samsung 4K TV,Electronics,TVs,,15,4K Smart TV,Samsung,2024-01-04
+SKU014,Sony A80K TV,Electronics,TVs,1499.99,12,,Sony,2024-01-03
+SKU015,Apple Watch Series 9,Accessories,Wearables,399.99,80,Latest smartwatch,Apple Inc,2024-01-02

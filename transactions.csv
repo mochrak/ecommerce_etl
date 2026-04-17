@@ -1,0 +1,16 @@
+order_id,product_name,category,price,quantity,customer_email,order_date,status
+1001,iPhone 14 Pro,Electronics,999.99,1,john@example.com,2024-01-15,completed
+1002,Samsung Galaxy,Electronics,-50,2,invalid-email,2024-01-16,pending
+1001,iPhone 14 Pro,Electronics,999.99,1,john@example.com,2024-01-15,completed
+1003,,Mobile,1200,0,,2024-01-17,cancelled
+1004,MacBook Air,Laptops,,1,alice@company.com,2024-01-18,completed
+1005,iPad Mini,Electronics,399.99,3,bob@gmail.com,2024-01-19,shipped
+,Sony Headphones,Audio,79.99,2,charlie@yahoo.com,2024-01-20,completed
+1007,Dell Monitor,Electronics,-150,1,diana@hotmail.com,2024-01-21,pending
+1008,LG TV,Electronics,799.99,,emily@outlook.com,2024-01-22,completed
+1009,Apple Watch,Accessories,299.99,1,frank.smith@gmail.com,2024-01-23,shipped
+1010,AirPods Pro,Accessories,249.99,2,invalid_email_format,2024-01-24,pending
+1011,Sony WH-1000XM5,Audio,349.99,1,grace@gmail.com,2024-01-25,completed
+1012,Nintendo Switch,Gaming,299.99,,henry@yahoo.com,2024-01-26,shipped
+1013,Xbox Series X,Gaming,499.99,1,,2024-01-27,completed
+1014,PS5,Gaming,499.99,1,iris.johnson@gmail.com,2024-01-28,pending

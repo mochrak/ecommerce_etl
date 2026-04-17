@@ -1,0 +1,12 @@
+order_id,product_name,category,price,quantity,customer_email,order_date
+1001,iPhone 14 Pro,Electronics,999.99,1,john@example.com,2024-01-15
+1002,Samsung Galaxy,eletronics,-50,2,invalid-email,2024-01-16
+1001,iPhone 14 Pro,Electronics,999.99,1,john@example.com,2024-01-15
+1003,,Mobile,1200,0,,2024-01-17
+1004,MacBook Air,Laptops,,1,alice@company.com,2024-01-18
+1005,iPad Mini,Electronics,399.99,3,bob@gmail.com,2024-01-19
+,Sony Headphones,Audio,79.99,2,charlie@yahoo.com,2024-01-20
+1007,Dell Monitor,Electronics,-150,1,diana@hotmail.com,2024-01-21
+1008,LG TV,Electronics,799.99,,emily@outlook.com,2024-01-22
+1009,Apple Watch,Accessories,299.99,1,frank.smith@gmail.com,2024-01-23
+1010,AirPods Pro,Accessories,249.99,2,invalid_email_format,2024-01-24

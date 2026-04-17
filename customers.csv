@@ -1,0 +1,15 @@
+customer_id,first_name,last_name,email,phone,country,registration_date,total_purchases,lifetime_value
+C001,John,Doe,john@example.com,+1-555-0001,USA,2023-01-15,5,4999.99
+C002,Jane,Smith,jane.smith@example.com,+1-555-0002,USA,2023-02-20,,15000.00
+C003,,Johnson,invalid-email,+1-555-0003,USA,2023-03-10,12,8500.50
+C004,Bob,Williams,bob@example.com,,Canada,2023-04-05,3,
+C005,Alice,Brown,alice.brown@example.com,+1-555-0005,USA,2023-05-12,7,6200.00
+C006,Charlie,Davis,charlie@yahoo.com,+1-555-0006,UK,2023-06-18,2,1500.00
+C007,Diana,Miller,diana.miller@example.com,,USA,2023-07-22,4,3200.00
+C001,John,Doe,john@example.com,+1-555-0001,USA,2023-01-15,5,4999.99
+C009,Emily,Wilson,emily@outlook.com,+1-555-0009,USA,2023-09-05,10,11500.00
+C010,Frank,Moore,frank.moore@example.com,+1-555-0010,,2023-10-15,1,200.00
+C011,Grace,Taylor,grace@gmail.com,+1-555-0011,Canada,2023-11-20,6,5100.00
+C012,Henry,Anderson,invalid_email,+1-555-0012,USA,2023-12-01,2,
+C013,Iris,Thomas,iris.johnson@gmail.com,+1-555-0013,USA,2024-01-10,1,299.99
+C014,Jack,Jackson,jack@example.com,,Germany,2024-02-15,,2500.00
